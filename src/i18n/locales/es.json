@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "characters": "Personajes",
+    "manuals": "Manuales",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión",
+    "login": "Iniciar sesión",
+    "register": "Registrarse"
+  },
+  "auth": {
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "loginTitle": "Iniciar sesión",
+    "registerTitle": "Crear cuenta",
+    "loginButton": "Entrar",
+    "registerButton": "Registrarse",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?"
+  },
+  "dashboard": {
+    "title": "Panel principal",
+    "welcome": "Bienvenido, {{name}}",
+    "myCharacters": "Mis personajes",
+    "createCharacter": "Crear personaje",
+    "totalCharacters": "Personajes totales"
+  },
+  "characters": {
+    "title": "Mis personajes",
+    "create": "Nuevo personaje",
+    "empty": "Aún no tienes personajes. ¡Crea el primero!",
+    "name": "Nombre del personaje",
+    "system": "Sistema de juego",
+    "createdAt": "Creado",
+    "actions": "Acciones",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Seguro que quieres eliminar a {{name}}?",
+    "generateTemplate": "Generar ficha con IA",
+    "generatingTemplate": "La IA está analizando el manual...",
+    "saveCharacter": "Guardar personaje"
+  },
+  "manuals": {
+    "title": "Manuales",
+    "upload": "Subir manual",
+    "process": "Procesar con IA",
+    "processing": "Procesando...",
+    "processed": "Procesado",
+    "pending": "Pendiente",
+    "filename": "Archivo",
+    "system": "Sistema",
+    "uploadedAt": "Subido",
+    "empty": "No hay manuales subidos.",
+    "selectPdf": "Selecciona un PDF",
+    "titleLabel": "Título del manual",
+    "systemLabel": "Sistema de juego"
+  },
+  "settings": {
+    "title": "Configuración",
+    "allowUserUploads": "Permitir subida de PDFs a usuarios",
+    "allowUserUploadsDesc": "Cuando está activo, los usuarios pueden subir sus propios manuales (homebrews).",
+    "save": "Guardar",
+    "saved": "Guardado correctamente"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "back": "Volver",
+    "language": "Idioma"
+  }
+}

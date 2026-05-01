@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "characters": "Characters",
+    "manuals": "Manuals",
+    "settings": "Settings",
+    "logout": "Log out",
+    "login": "Log in",
+    "register": "Sign up"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "loginTitle": "Log in",
+    "registerTitle": "Create account",
+    "loginButton": "Log in",
+    "registerButton": "Sign up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "myCharacters": "My characters",
+    "createCharacter": "Create character",
+    "totalCharacters": "Total characters"
+  },
+  "characters": {
+    "title": "My characters",
+    "create": "New character",
+    "empty": "You have no characters yet. Create your first one!",
+    "name": "Character name",
+    "system": "Game system",
+    "createdAt": "Created",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteConfirm": "Are you sure you want to delete {{name}}?",
+    "generateTemplate": "Generate sheet with AI",
+    "generatingTemplate": "AI is analysing the manual...",
+    "saveCharacter": "Save character"
+  },
+  "manuals": {
+    "title": "Manuals",
+    "upload": "Upload manual",
+    "process": "Process with AI",
+    "processing": "Processing...",
+    "processed": "Processed",
+    "pending": "Pending",
+    "filename": "File",
+    "system": "System",
+    "uploadedAt": "Uploaded",
+    "empty": "No manuals uploaded.",
+    "selectPdf": "Select a PDF",
+    "titleLabel": "Manual title",
+    "systemLabel": "Game system"
+  },
+  "settings": {
+    "title": "Settings",
+    "allowUserUploads": "Allow PDF uploads by users",
+    "allowUserUploadsDesc": "When enabled, users can upload their own manuals (homebrews).",
+    "save": "Save",
+    "saved": "Saved successfully"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "language": "Language"
+  }
+}
