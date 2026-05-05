@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { api } from '@/lib/api';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
 import type { Character } from '@/types';
 
 export function Characters() {
@@ -31,9 +31,9 @@ export function Characters() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold">{t('characters.title')}</h1>
-        <Button asChild>
-          <Link to="/characters/new">{t('characters.create')}</Link>
-        </Button>
+        <Link to="/characters/new" className={buttonVariants()}>
+          {t('characters.create')}
+        </Link>
       </div>
 
       {characters.length === 0 ? (
