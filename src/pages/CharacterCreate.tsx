@@ -21,17 +21,12 @@ export function CharacterCreate() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    api.get<{ success: boolean; data: GameSystem[] }>('/characters/template/systems').catch(() => {});
-    // Cargamos sistemas desde los manuales disponibles
-    api.get<{ success: boolean; data: { gameSystem: GameSystem }[] }>('/manuals').then((res) => {
+    api.get<{ success: boolean; data: GameSystem[] }>('/game-systems').then((res) => {
       if (res.data.data) {
-        const unique = new Map<string, GameSystem>();
-        res.data.data.forEach((m) => {
-          if (!unique.has(m.gameSystem.id ?? m.gameSystem.slug)) {
-            unique.set(m.gameSystem.slug, m.gameSystem as GameSystem);
-          }
-        });
-        setSystems(Array.from(unique.values()));
+        setSystems(res.data.data);
+        if (res.data.data.length === 1) {
+          setSelectedSystem(res.data.data[0].id);
+        }
       }
     });
   }, []);
